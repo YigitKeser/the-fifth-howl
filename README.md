@@ -1,6 +1,6 @@
 # The Fifth Howl
 
-A top-down spell arena for Windows, played online with friends or against bots. Beta 1.2.
+A top-down spell arena for Windows, played online with friends or against bots. Beta 1.3.
 
 **[Download the game](https://github.com/YigitKeser/the-fifth-howl/releases/latest)** (open the page and click the `.zip` under Assets)
 
@@ -12,7 +12,7 @@ Right mouse button walks, Q and W cast at the cursor, E dashes, R is your ultima
 
 ---
 
-Windows için, arkadaşlarla çevrim içi ya da botlara karşı oynanan bir büyü arenası. Beta 1.2.
+Windows için, arkadaşlarla çevrim içi ya da botlara karşı oynanan bir büyü arenası. Beta 1.3.
 
 1. Yukarıdaki bağlantıyı açın, "Assets" altındaki `.zip` dosyasını indirin.
 2. Zip'e sağ tıklayıp "Tümünü ayıkla" deyin, sonra klasördeki `WizardArena.exe` dosyasını çalıştırın.
