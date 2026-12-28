@@ -1,0 +1,394 @@
+# Değişiklikler / What’s new
+
+[Oyunu indir / Download](README.md)
+
+## Beta 1.4
+
+### Türkçe
+
+- **Dereceli maç** eklendi. Rakipler çevrim içi bulunur, boş yerleri botlar doldurur.
+- **Puan ve kademeler** eklendi: Bronz, Gümüş, Altın, Elmas, Beşinci Uluma. Kademe ilk 5 maçtan sonra belli olur.
+- **Erken ayrılma:** Dereceli maçı bitmeden bırakan oyuncu sonuncu sayılır (final raundunda elenenler hariç). Bağlantısı kopan oyuncu maça dönebilir.
+- **Denge:** Kurdun Gücü büyüleri 2 kat yerine 1,5 kat hızlı doldurur. Yıldırım kancası daha sert vurur. Buz duvarı daha erken, rüzgâr ve yıldırım duvarları daha geç hazır olur.
+
+### English
+
+- **Ranked matches** added. Opponents are found online, and bots fill the empty slots.
+- **Rating and tiers** added: Bronze, Silver, Gold, Diamond, and Fifth Howl. The tier is set after the first 5 matches.
+- **Leaving early:** Leaving a ranked match before it ends counts as last place, unless you were eliminated in the final round. Disconnected players can rejoin.
+- **Balance:** Wolf’s Might recharges spells 1.5 times as fast instead of twice as fast. The lightning hook hits harder. The ice wall is ready sooner, the wind and lightning walls later.
+
+<details>
+<summary><b>Beta 1.3</b></summary>
+
+### Türkçe
+
+- **Takımlı oyun** eklendi: 2’ye 2, 3’e 3 ya da 4’e 4, çevrim içi ya da botlara karşı.
+- **Kurt Gecesi** eklendi. 3. raunttan önce o raundun özel kuralı oylanır.
+- **Yeni ulti, Çoban Yıldızı:** Yakındaki rakipleri kendine çeker, sonra dışarı savurur.
+- **Kan davası:** Son eleyen rakip kırmızı bir izle işaretlenir. Onu elemek intikam sayılır.
+- **Denge:** Ultilerin gücü birbirine yaklaştırıldı. Bram taşıdığı rakibi daha uzağa savurur.
+
+### English
+
+- **Team mode** added: 2 v 2, 3 v 3, or 4 v 4, online or against bots.
+- **Wolf Night** added. Before round 3, players vote on a special rule for that round.
+- **New ultimate, Shepherd’s Star:** Pulls nearby opponents in, then throws them outward.
+- **Blood feud:** A red mark shows the opponent who eliminated you. Eliminate them to take revenge.
+- **Balance:** The ultimates are closer in strength. Bram throws the opponent he carries farther.
+
+</details>
+
+<details>
+<summary><b>Beta 1.2</b></summary>
+
+### Türkçe
+
+- **Büyücüler:** Sorrel, Hush, Reed, Vesper, Marlow, Clarion ve Thistle’ın özellikleri güçlendirildi.
+- **Denge:** Q her rauntta daha çok hasar verir. Kurdun Gücü büyüleri 3 kat yerine 2 kat hızlı doldurur.
+- **Yer Değişimi** 11 yerine 18 metreye ulaşır.
+- **Gölge Kurt** daha hızlı koşar. Görünmezlik ekranda belirtilir.
+- **Kamera** daha uzağa alındı. Uzaklık seçeneklerden ya da fare tekerleğiyle ayarlanır.
+- **Maç sonu:** Ezeli rakipler ve maçın öne çıkan anları gösterilir.
+
+### English
+
+- **Wizards:** Stronger abilities for Sorrel, Hush, Reed, Vesper, Marlow, Clarion, and Thistle.
+- **Balance:** Q deals more damage each round. Wolf’s Might recharges spells twice as fast instead of three times.
+- **Trading Places** reaches 18 meters instead of 11.
+- **Shadow Wolf** runs faster, and the screen shows when you are invisible.
+- **Camera** moved farther back. Set the distance in the options or with the mouse wheel.
+- **After the match:** Archrivals and highlights are shown.
+
+</details>
+
+<details>
+<summary><b>Beta 1.1</b></summary>
+
+### Türkçe
+
+- **Savurma:** Can azaldıkça yalnız savrulma değil, rakibi savurma gücü de artar.
+- **Üçlü Q:** 3. seviyede beş mermi yerine üç güçlü mermi seçilebilir.
+- **İzleme:** İzlenen oyuncu elenince ayakta kalan bir büyücüyle sürer.
+- **Düzeltme:** Maç kaydedilirken yavaş bir disk artık oyunu bekletmez.
+
+### English
+
+- **Knockback:** Low health now also increases how far your hits throw opponents.
+- **Triple Q:** At level 3, choose three strong bolts instead of five bolts.
+- **Spectating** continues with another wizard when the watched player is eliminated.
+- **Fix:** A slow disk no longer pauses the game while a match is saved.
+
+</details>
+
+<details>
+<summary><b>Beta 1</b></summary>
+
+### Türkçe
+
+- **Final raundu:** Önceki rauntlarda kazanılanlar ultiyi doldurur. Son iki büyücü kalınca arena daralır.
+- **Eğitim** eklendi. İlk açılışta başlar, menüden de açılabilir.
+- **İzleme:** Süren çevrim içi maçlar izlenebilir.
+- **Seri elemeler** davul, korno ve yazıyla duyurulur. Atış ve isabet sesleri yenilendi.
+
+### English
+
+- **Final round:** Rounds won earlier charge your ultimate. The arena shrinks when two wizards remain.
+- **Tutorial** added. It starts on first launch and can be opened from the menu.
+- **Spectating:** Online matches in progress can be watched.
+- **Elimination streaks** are announced with drums, horns, and text. New casting and hit sounds.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 22 / Trial version 22</b></summary>
+
+### Türkçe
+
+- **Çevrim içi oyun** eklendi. Odalar herkese açık olabilir ya da yalnız kodla katılım alabilir. Boş yerleri botlar doldurur.
+- **Maça dönüş:** Bağlantısı kopan oyuncu 2 dakika içinde maça dönebilir.
+- **Ping** ekranda, istatistik tablosunda ve odada gösterilir.
+- **Büyücü sayısı** 2 ile 8 arasında seçilebilir, varsayılan 6.
+
+### English
+
+- **Online play** added. Rooms can be open to everyone or joined by code only. Bots fill the empty slots.
+- **Rejoining:** Disconnected players can return to the match within 2 minutes.
+- **Ping** is shown on screen, in the statistics, and in the room.
+- **Number of wizards** can be set from 2 to 8. The default is 6.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 21 / Trial version 21</b></summary>
+
+### Türkçe
+
+- **Düzeltme:** Ulti seçiminde Yer Değişimi kartı çıkınca ekranın bozulması giderildi.
+
+### English
+
+- **Fix:** The ultimate selection screen no longer breaks when Trading Places is offered.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 20 / Trial version 20</b></summary>
+
+### Türkçe
+
+- **Yeni ulti, Yer Değişimi:** Vurulan rakiple yer değiştirir. Rakip atılarak kurtulabilir.
+- **Bram** atılırken çarptığı ilk rakibi sürükler ve savurur.
+- **Vesper**’in Kusursuz Atılması Q ile birlikte W’yi de hazır eder.
+- **Sesler:** Büyü sesleri güçlendirildi, ultilerin ve menünün eksik sesleri tamamlandı.
+- **Düzeltmeler:** Büyücü, buz duvarının çevresinden dolaşır. Rüzgâr kancasının rakibi uzağa ışınlaması giderildi.
+
+### English
+
+- **New ultimate, Trading Places:** Swaps places with the opponent it hits. A dash breaks the bond.
+- **Bram** carries the first opponent he dashes into, then throws them.
+- **Vesper**’s Perfect Dash readies W as well as Q.
+- **Sound:** Fuller spell sounds, and the missing ultimate and menu sounds added.
+- **Fixes:** Wizards walk around ice walls. The wind hook no longer teleports opponents.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 19 / Trial version 19</b></summary>
+
+### Türkçe
+
+- **Büyülerin dış çizgisi** atan büyücünün rengini taşır.
+- **Güncelleme penceresi** yenilikleri gösterir.
+- **Denge:** Yıldırım biraz zayıflatıldı, rüzgâr ve Büyük Uluma biraz güçlendirildi.
+
+### English
+
+- **Spell outlines** show the color of the wizard who cast them.
+- **The update window** shows what is new.
+- **Balance:** Lightning is slightly weaker, wind and Great Howl slightly stronger.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 18 / Trial version 18</b></summary>
+
+### Türkçe
+
+- **Atılma** rakibi temas yönünde savurur.
+- **Büyü atma biçimi** duraklatma ekranından değiştirilebilir.
+- **Düzeltme:** Duraklatma ekranına tıklamak arkadaki kartı seçmez.
+
+### English
+
+- **Dashes** throw opponents in the direction of the hit.
+- **The casting method** can be changed on the pause screen.
+- **Fix:** Clicking the pause screen no longer picks the card behind it.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 17 / Trial version 17</b></summary>
+
+### Türkçe
+
+- **Yeni W büyüsü, patlama:** İşaretlenen yer kısa süre sonra patlar ve rakipleri savurur.
+- **Kurt Hücumu** hazırlanırken bir kalkan büyücüyü korur.
+- **Yıldırım Q:** Yakında başka rakip yoksa aynı rakibe ikinci kez çarpar.
+- **Büyücü seçimi:** Maçta bir kez F ile üç yeni büyücü istenebilir.
+
+### English
+
+- **New W spell, burst:** The marked spot explodes after a moment and throws opponents.
+- **Wolf Charge:** A shield protects the wizard while casting.
+- **Lightning Q** strikes the same opponent again if nobody else is near.
+- **Wizard selection:** Press F once per match to see three other wizards.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 16 / Trial version 16</b></summary>
+
+### Türkçe
+
+- **Kontroller:** Büyü hazırlarken atılma imlece doğru gider. Takılma sırasında basılan tuşlar kaybolmaz.
+- **Düzeltmeler:** Kanca, yıldırımlı Büyük Uluma, atılma ve yavaşlatma ile ilgili hatalar giderildi.
+- **Raunt sonu:** Kazanan büyücü raunt bittikten sonra can kaybetmez.
+
+### English
+
+- **Controls:** Dashing while casting goes toward the cursor. Keys pressed during a stutter are not lost.
+- **Fixes:** Several faults with hooks, the lightning Great Howl, dashes, and slowing.
+- **End of round:** The winner no longer loses health after the round ends.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 15 / Trial version 15</b></summary>
+
+### Türkçe
+
+- **İkinci büyü atma biçimi** eklendi: tuşla nişan alınır, sol tıkla atılır.
+- **Düzeltme:** “Son raunt” yazısı büyücünün üstünü örtmez.
+
+### English
+
+- **A second casting method** added: aim with the key, cast with a left-click.
+- **Fix:** The “Final round” text no longer covers the wizard.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 14 / Trial version 14</b></summary>
+
+### Türkçe
+
+- **Başlangıç:** Maç Q, W ve E ile başlar. Kanca ya da duvar ilk raunttan önce seçilir.
+- **Ulti** daha erken dolar. Atılan her büyü de katkı sağlar.
+- **Görünüm:** Ateş, yıldırım ve rüzgâr duvarları yenilendi, yürüyüş animasyonu düzeltildi.
+
+### English
+
+- **Start:** Matches begin with Q, W, and E. Hook or wall is chosen before the first round.
+- **Ultimates** charge sooner, and every spell cast adds to the charge.
+- **Look:** New fire, lightning, and wind walls, and a corrected walking animation.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 12 / Trial version 12</b></summary>
+
+### Türkçe
+
+- **Büyücü özellikleri** eklendi. Her büyücünün kendine özgü bir yeteneği var.
+- **Büyücü seçimi** maç başında, üç rastgele kart arasından yapılır.
+- **Denge:** Dört elementin gücü yeniden ayarlandı.
+
+### English
+
+- **Wizard abilities** added. Each wizard has a skill of their own.
+- **Wizard selection** takes place at the start of the match, from three random cards.
+- **Balance:** The strength of the four elements was adjusted.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 11 / Trial version 11</b></summary>
+
+### Türkçe
+
+- **Haritalar:** Kurt Taşı’nın ve Donmuş Göl’ün çevresine çamlar ve kayalar eklendi.
+
+### English
+
+- **Maps:** Pines and rocks added around Wolfstone and Frozen Lake.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 10 / Trial version 10</b></summary>
+
+### Türkçe
+
+- **Düzeltme:** 1440p ekranlarda takılmaya yol açan hata giderildi.
+- **Görünüm:** Donmuş Göl, kurdun yüzü ve dört büyücü yenilendi.
+- **Giriş ekranında** kurt konuşur. Maç bitirdikçe yeni sözleri açılır.
+
+### English
+
+- **Fix:** A fault that caused stutter on 1440p screens.
+- **Look:** New Frozen Lake, wolf face, and four wizard models.
+- **The wolf speaks** on the title screen. Finishing matches unlocks new lines.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 9 / Trial version 9</b></summary>
+
+### Türkçe
+
+- **Final:** Son raundu kazanan maçı kazanır. Yüksek puan, finale daha çok canla başlatır.
+- **Kartlar:** Her raunttan önce iki karttan biri seçilir. Maçta bir kez F ile yeni kartlar istenebilir.
+- **Duvar ve sütunlar:** Duvar büyücünün önünde açılır ve mermileri durdurur. Her hırlamada bir sütun batar.
+- **Kusursuz Atılma** eklendi. Tam zamanında atılmak bekleme süresini kısaltır.
+- **Hikâye:** Büyücülerin sözleri ve maç bitirdikçe açılan bölümler eklendi.
+- **Görünüm ve ses:** Yeni logo, giriş ekranı, büyücü çizimleri, müzik ve sesler.
+
+### English
+
+- **Final:** Winning the last round wins the match. More points mean more health at its start.
+- **Cards:** Choose one of two cards before each round. Press F once per match for new cards.
+- **Walls and pillars:** Walls open in front of the wizard and block bolts. One pillar sinks with each growl.
+- **Perfect Dash** added. A well-timed dash is ready again sooner.
+- **Story:** Wizard lines, and chapters unlocked by finishing matches.
+- **Look and sound:** New logo, title screen, wizard designs, music, and sounds.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 7 / Trial version 7</b></summary>
+
+### Türkçe
+
+- **Menü ve giriş ekranı** yenilendi. Büyücü, portreler arasından seçilir.
+- **Performans:** Yavaş bilgisayarlarda grafik kalitesi kendiliğinden düşer.
+- **Görünüm:** Son raunt gün batımında oynanır. Büyü duvarları yenilendi.
+
+### English
+
+- **New menu and title screen.** Wizards are chosen from portraits.
+- **Performance:** Graphics quality drops automatically on slow computers.
+- **Look:** The last round is played at sunset. New spell walls.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 6 / Trial version 6</b></summary>
+
+### Türkçe
+
+- **Üç harita:** Kurt Taşı, Donmuş Göl, Rüzgâr Geçidi.
+- **Sekiz büyücü:** Sorrel, Hush, Reed, Bram, Vesper, Marlow, Clarion, Thistle.
+- **Büyü atma:** Mermi, kanca ve duvar kısa bir hazırlık süresinin ardından çıkar.
+- **Kanca:** Yakalanan büyücü daha çabuk kurtulur ve bir saniye yeniden yakalanmaz.
+- **Denge:** Bütün büyülerin gücü yeniden ayarlandı.
+
+### English
+
+- **Three maps:** Wolfstone, Frozen Lake, and Windpass.
+- **Eight wizards:** Sorrel, Hush, Reed, Bram, Vesper, Marlow, Clarion, and Thistle.
+- **Casting:** Bolts, hooks, and walls have a short cast time.
+- **Hook:** Hooked wizards break free sooner and cannot be hooked again for one second.
+- **Balance:** The strength of all spells was adjusted.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 4 / Trial version 4</b></summary>
+
+### Türkçe
+
+- **Ultiler** R tuşuna eklendi.
+- **Büyü kitabı** eklendi, arena ve büyü görüntüleri yenilendi.
+- **Güncelleme:** Yeni sürüm çıkınca oyun açılışta sorar.
+
+### English
+
+- **Ultimates** added on R.
+- **Spell book** added, with a new look for the arena and spells.
+- **Updates:** The game asks at launch when a new version is available.
+
+</details>
+
+<details>
+<summary><b>Deneme sürümü 3 / Trial version 3</b></summary>
+
+### Türkçe
+
+- Bu sayfadaki ilk sürüm.
+
+### English
+
+- The first version on this page.
+
+</details>
