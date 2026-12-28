@@ -2,7 +2,32 @@
 
 [Oyunu indir / Download](README.md)
 
-## Beta 1.4
+## Beta 2.0
+
+### Türkçe
+
+- **İki yeni ulti:** Dev El uzaktaki rakibi yakalayıp fırlatır, Gök Yumruğu seçilen yere iner. Üç ultinin adı ve görünümü değişti: Dev Çan (Büyük Uluma), Fırtına Boğası (Kurt Hücumu), Kum Saati (Kurdun Gücü).
+- **Sesli sohbet:** Oyun odalarında açılabilir, kapalı gelir. Takımlı maçta yalnız takım arkadaşları duyar.
+- **Lava çekme:** Arenanın dışındaki büyücü, kanca ya da Yer Değişimi ile rakibini lava çekebilir.
+- **Dereceli maç:** Ekran sadeleşti, harita her maçta rastgele seçilir.
+- **Kurt Gecesi:** Oylama ekranı yenilendi, her kuralın etkisi küçük bir sahneyle gösterilir.
+- **Görünüm ve ses:** Menüler, büyü simgeleri, vuruş efektleri ve dövüş sesleri yenilendi.
+- **Seçenekler:** Tuşlar, çözünürlük, dikey eşitleme ve ekran sarsıntısı ayarlanabilir.
+- **Denge:** Dev Çan daha uzağa savurur, Kum Saati daha uzun sürer. Gölge Kurt daha kısa sürer ve daha az hasar verir.
+
+### English
+
+- **Two new ultimates:** Titan’s Grip grabs a distant opponent and throws them, Sky Fist lands where you aim. Three ultimates have a new name and look: Great Bell (Great Howl), Storm Bull (Wolf Charge), and Hourglass (Wolf’s Might).
+- **Voice chat:** Available in game lobbies and off by default. In team matches, only teammates can hear each other.
+- **Dragging into lava:** A wizard outside the arena can pull an opponent into the lava with a hook or Trading Places.
+- **Ranked match:** A simpler screen and a random map for every match.
+- **Wolf Night:** A new voting screen shows the effect of each rule in a small scene.
+- **Look and sound:** New menus, spell icons, hit effects, and combat sounds.
+- **Options:** Keys, resolution, vertical sync, and screen shake can be changed.
+- **Balance:** Great Bell knocks back farther and Hourglass lasts longer. Shadow Wolf is shorter and deals less damage.
+
+<details>
+<summary><b>Beta 1.4</b></summary>
 
 ### Türkçe
 
@@ -17,6 +42,8 @@
 - **Rating and tiers** added: Bronze, Silver, Gold, Diamond, and Fifth Howl. The tier is set after the first 5 matches.
 - **Leaving early:** Leaving a ranked match before it ends counts as last place, unless you were eliminated in the final round. Disconnected players can rejoin.
 - **Balance:** Wolf’s Might recharges spells 1.5 times as fast instead of twice as fast. The lightning hook hits harder. The ice wall is ready sooner, the wind and lightning walls later.
+
+</details>
 
 <details>
 <summary><b>Beta 1.3</b></summary>
