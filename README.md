@@ -6,7 +6,7 @@ Dereceli maçlara gir, arkadaşlarınla ya da botlara karşı oyna.
 Knock your opponents into the lava and be the last wizard standing.
 Play ranked matches, with friends, or against bots.
 
-## [⬇ Oyunu indir / Download (Windows, .zip)](https://github.com/YigitKeser/the-fifth-howl/releases/download/v27/WizardArena-surum27.zip)
+## [⬇ Oyunu indir / Download (Windows, .zip)](https://github.com/YigitKeser/the-fifth-howl/releases/latest/download/The-Fifth-Howl-Windows.zip)
 
 **Türkçe**
 
