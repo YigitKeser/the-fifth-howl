@@ -9,6 +9,7 @@
 - Adını çevrim içi olan herkes görür. Sıralamada adın ve puanın herkese açıktır. Gerçek adını yazman gerekmez.
 - Bir yıl çevrim içi oynamazsan adın silinir, sonuçlar yalnız oyuncu numarasıyla kalır. Silinen ad günlük yedeklerde en çok 14 gün daha durur.
 - Adının daha önce silinmesi için oyunu sana veren kişiye yaz.
+- Sesli sohbet isteğe bağlıdır ve yalnız oyun odalarında çalışır. Ses sunucudan geçer, saklanmaz.
 
 **Botlara karşı maçlar** yalnız kendi bilgisayarına kaydedilir, hiçbir yere gönderilmez.
 
@@ -23,6 +24,7 @@
 - Everyone online can see your name. Your name and rating are public on the leaderboard. You don’t have to use your real name.
 - If you don’t play online for a year, your name is deleted and the results remain only with the player number. A deleted name stays in daily backups for up to 14 more days.
 - To have your name deleted sooner, contact the person who gave you the game.
+- Voice chat is optional and works only in game lobbies. Voice passes through the server and is not stored.
 
 **Matches against bots** are saved only on your computer and are not sent anywhere.
 
