@@ -2,7 +2,20 @@
 
 [Oyunu indir / Download](README.md)
 
-## Beta 2.0
+## Beta 2.0.1
+
+### Türkçe
+
+- **Sesler:** Vuruşlar ve patlamalar daha dolgun, kalabalık anlarda daha çok ses birlikte duyulur.
+- **Şimşeğin** patlama ve atılma sesi yenilendi.
+
+### English
+
+- **Sound:** Hits and blasts are fuller, and more sounds are heard together in busy moments.
+- **Lightning:** New blast and dash sounds.
+
+<details>
+<summary><b>Beta 2.0</b></summary>
 
 ### Türkçe
 
@@ -25,6 +38,8 @@
 - **Look and sound:** New menus, spell icons, hit effects, and combat sounds.
 - **Options:** Keys, resolution, vertical sync, and screen shake can be changed.
 - **Balance:** Great Bell knocks back farther and Hourglass lasts longer. Shadow Wolf is shorter and deals less damage.
+
+</details>
 
 <details>
 <summary><b>Beta 1.4</b></summary>
