@@ -2,7 +2,28 @@
 
 [Oyunu indir / Download](README.md)
 
-## Beta 2.0.1
+## Beta 2.1
+
+### Türkçe
+
+- **Kurt Gecesi:** Maçta iki oylama var. 2. raunttan önce seçilen arena kuralı son raunda kadar, 4. raunttan önce seçilen büyü kuralı o raunt boyunca geçerlidir. Seçenekler arasında bazen “Böyle Devam” çıkar, kazanırsa hiçbir şey değişmez. Harita seçimi kalktı, her maç Kurt Taşı’nda başlar.
+- **Kart seçimi:** Üç yerine dört büyücüden biri seçilir. Bir kart yenilenince ötekiler aynı kalır.
+- **Sesler:** Atış ve uçuş artık kesintisiz tek ses, isabet ayrı duyulur. Ateşi, buzu, yıldırımı, Fırtına Boğası’nı ve kurdu sesinden tanırsın, ekranda gördüğün ultiyi uzaktan da duyarsın.
+- **Müzik:** Menüde ve maçta yeni müzik çalar.
+- **Takımlı maç:** İkili artık iki, üç ya da dört takımla oynanabilir. Oyun odalarında oda sahibi takımları bir kez ya da her maçtan önce karıştırabilir.
+- **Görünüm:** Çoban Yıldızı’nın çekimi ve patlaması yenilendi. Yer Değişimi kimin nereye geçeceğini gösterir, Kum Saati’nin kumu büyücünün ayakları altında akar. Kart resimleri yenilendi, Rüzgâr Geçidi’ne yel değirmenleri geldi.
+
+### English
+
+- **Wolf Night:** Two votes per match. The arena rule chosen before round 2 lasts until the final round, the spell rule chosen before round 4 lasts for that round. Sometimes “Keep Going” is among the choices; if it wins, nothing changes. Map selection is gone; every match starts at Wolfstone.
+- **Card choices:** Choose from four wizards instead of three. Reroll one card and the others stay.
+- **Sound:** The cast and the flight are now one continuous sound, and the hit is separate. You can tell fire, ice, lightning, the Storm Bull, and the wolf apart by ear, and you hear any ultimate you see on screen, even far away.
+- **Music:** New music in the menu and in matches.
+- **Team mode:** Duos can now be played with two, three, or four teams. In game lobbies, the host can shuffle the teams once or before every match.
+- **Look:** Shepherd Star has a new pull and burst. Trading Places shows where each wizard will stand, and Hourglass sand runs under the wizard’s feet. New card pictures, and windmills in Windpass.
+
+<details>
+<summary><b>Beta 2.0.1</b></summary>
 
 ### Türkçe
 
@@ -13,6 +34,8 @@
 
 - **Sound:** Hits and blasts are fuller, and more sounds are heard together in busy moments.
 - **Lightning:** New blast and dash sounds.
+
+</details>
 
 <details>
 <summary><b>Beta 2.0</b></summary>
@@ -65,7 +88,7 @@
 
 ### Türkçe
 
-- **Takımlı oyun** eklendi: 2’ye 2, 3’e 3 ya da 4’e 4, çevrim içi ya da botlara karşı.
+- **Takımlı oyun** eklendi: çevrim içi ya da botlara karşı oynanır.
 - **Kurt Gecesi** eklendi. 3. raunttan önce o raundun özel kuralı oylanır.
 - **Yeni ulti, Çoban Yıldızı:** Yakındaki rakipleri kendine çeker, sonra dışarı savurur.
 - **Kan davası:** Son eleyen rakip kırmızı bir izle işaretlenir. Onu elemek intikam sayılır.
@@ -73,7 +96,7 @@
 
 ### English
 
-- **Team mode** added: 2 v 2, 3 v 3, or 4 v 4, online or against bots.
+- **Team mode** added: play it online or against bots.
 - **Wolf Night** added. Before round 3, players vote on a special rule for that round.
 - **New ultimate, Shepherd’s Star:** Pulls nearby opponents in, then throws them outward.
 - **Blood feud:** A red mark shows the opponent who eliminated you. Eliminate them to take revenge.
