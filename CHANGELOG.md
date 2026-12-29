@@ -2,7 +2,28 @@
 
 [Oyunu indir / Download](README.md)
 
-## Beta 2.1
+## Beta 2.2
+
+### Türkçe
+
+- **Beş büyücünün hüneri yenilendi:** Sorrel atıldıktan hemen sonra attığı Q ile kritik vurur. Marlow Q’yu basılı tutar, mermi 4 metre gittikten sonra tuşu bırakınca patlar. Clarion çevresindeki halka kapanırken Q atarsa mermi büyür ve daha uzağa savurur. Reed arenanın dışındayken Q attığı yöne, merminin ardından arenaya kayar. Thistle rakiplerin içinden yürüyüp geçer ve çıkınca kısa süre hızlanır.
+- **Kancalar:** Ateşin ve buzun zinciri çektikten sonra 2 saniye kalır, ateş yakar, buz yavaşlatır. Yıldırım kancası seni rakibin yanına çeker ve onu kısa süre sersemletir. Atılmak, araya giren sütun ya da uzaklaşmak zinciri koparır.
+- **Ateş:** Yaktığın rakibi Alev Topu ile vurursan kalan alevin hasarı bir anda gelir.
+- **Duvarlar:** Rakibin her duvarı Fırtına Boğası’nı durdurur, duvar da yıkılır.
+- **Kartlar:** Atılmanın kaç metre savurduğu yazar.
+- **Sesler:** Ateş ve buz büyülerinin sesleri düzeltildi. Kullanılan kayıtlardan biri, düzenlenerek: “ice.wav”, Sempoo, [freesound.org](https://freesound.org/people/Sempoo/sounds/380761), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+### English
+
+- **Five wizards have new traits:** Sorrel lands a critical hit with a Q cast right after a dash. Marlow holds Q and lets go once the bolt has flown 4 meters, and it bursts. Clarion casts Q as the ring closes for a bigger bolt that knocks back farther. Reed, when outside the arena, casts Q toward it and rides the bolt back in. Thistle walks through opponents and speeds up for a moment on the way out.
+- **Hooks:** The chains of fire and ice stay for 2 seconds after the pull; fire burns and ice slows. The lightning hook pulls you to your opponent and stuns them briefly. Dashing, a pillar in between, or enough distance breaks the chain.
+- **Fire:** Hit an opponent you set on fire with Fireball and the rest of the fire’s damage lands at once.
+- **Walls:** Any enemy wall stops Storm Bull, and the wall falls.
+- **Cards:** Each dash card shows how far it knocks opponents back.
+- **Sound:** Better sounds for fire and ice spells. One of the recordings used, edited: “ice.wav”, Sempoo, [freesound.org](https://freesound.org/people/Sempoo/sounds/380761), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+<details>
+<summary><b>Beta 2.1</b></summary>
 
 ### Türkçe
 
@@ -21,6 +42,8 @@
 - **Music:** New music in the menu and in matches.
 - **Team mode:** Duos can now be played with two, three, or four teams. In game lobbies, the host can shuffle the teams once or before every match.
 - **Look:** Shepherd Star has a new pull and burst. Trading Places shows where each wizard will stand, and Hourglass sand runs under the wizard’s feet. New card pictures, and windmills in Windpass.
+
+</details>
 
 <details>
 <summary><b>Beta 2.0.1</b></summary>
