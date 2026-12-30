@@ -2,7 +2,56 @@
 
 [Oyunu indir / Download](README.md)
 
-## Beta 2.2
+## Beta 2.3
+
+### Türkçe
+
+- **Dört yeni büyücü:** Flint, Hazel, Sable ve Teasel.
+- **Büyücülerin hünerleri:**
+  - Sorrel: atılmanın ardından üç saniye içinde attığı Q kritik vurur.
+  - Hush: yürürken büyü yapar. Q yürüdüğü yana kavis çizip nişan aldığı yere varır.
+  - Reed: lav onu 1,5 saniye yakmaz ve yavaşlatmaz, ama darbe alınca daha uzağa savrulur.
+  - Bram: atılırken çarptığı ilk rakibi sürükler, yürüdüğü yöne savurur. Sürüklenen atılırsa kurtulur.
+  - Vesper: atıldıktan sonra 3 saniye içinde yeniden E’ye basarsa atıldığı yere geri döner.
+  - Marlow: Q basılı tutulur, mermi 3 m uçtuktan sonra bırakılınca patlar.
+  - Clarion: çevresinde bir halka dolar. Dolunca yanına yaklaşan ilk rakibi savurur.
+  - Thistle: rakibin içinden geçince ona az hasar verir ve hızlanır. Rakip yavaşlar ve kısa süre atılamaz.
+  - Flint: atılınca ardında bir kaya kalır. Kayaya büyüyle vurursa kaya fırlar.
+  - Hazel: Q basılıyken güç biriktirir, bırakınca atar. Biriktirirken yavaş yürür.
+  - Sable: yanından atıldığı rakibin W’sini bir kullanımlık çalar. İlk rauntta onun yerine Q’sunu çalar.
+  - Teasel: hareketsiz kalınca dikenleri çıkar. Darbeler onu çok az savurur, ona dokunan geri savrulur.
+- **Düşme nedeni:** Düşünce seni kimin düşürdüğünü ve canının nereye gittiğini görürsün. Savrulduğun yol arenada noktalarla belirir.
+- **Raunt puanı:** Raunt sonunda kazandığın puan ve son raunda kaç canla başlayacağın yazar.
+- **Ustalık:** Her büyücünün 3 ustalık hedefi var. Güç vermezler. İlerlemeni maç sonunda ve büyücünün hikâye sayfasında görebilirsin.
+- **Ultiler:** Dev El ve Gök Yumruğu yeni bir görünüm kazandı.
+- **Sesler:** Büyü, vuruş ve menü sesleri oyunun ilk sürümlerindeki hâline döndü. Kurt artık gerçek bir kurt.
+- **Denge:** Q bekleme süreleri: Ateş 3,1 sn (3 idi), Buz 3,3 sn (3,4 idi), Yıldırım 3,5 sn (3,6 idi). Rüzgâr değişmedi.
+
+### English
+
+- **Four new wizards:** Flint, Hazel, Sable, and Teasel.
+- **All twelve gifts:**
+  - Sorrel: a Q cast within three seconds of a dash lands a critical hit.
+  - Hush: casts while walking. Q curves to the side Hush walks, then hits where it was aimed.
+  - Reed: lava does not burn or slow Reed for 1.5 seconds, but hits throw Reed farther.
+  - Bram: the dash drags the first opponent in the way, then throws them the way Bram was walking. A dash breaks free.
+  - Vesper: pressing E again within 3 seconds of a dash returns Vesper to where it began.
+  - Marlow: hold Q, then let go after 3 m to burst the bolt.
+  - Clarion: a ring fills around Clarion. Once full, it blasts away the first opponent who comes close.
+  - Thistle: passing through an opponent deals a little damage and speeds Thistle up. The opponent slows down and briefly cannot dash.
+  - Flint: a dash leaves a boulder behind. Hit it with a spell to send it flying.
+  - Hazel: holding Q charges it up, letting go fires it. Hazel walks slower while charging.
+  - Sable: dashing past an opponent steals their W for one use. In round 1 it steals their Q instead.
+  - Teasel: standing still raises spikes. Hits barely move Teasel, and anyone who touches the spikes is thrown back.
+- **Why you fell:** When you fall, see who took you down and where your health went. Dots in the arena show the way you flew.
+- **Round points:** At round end, see the points you earned and the health you will start the final round with.
+- **Mastery:** Each wizard has 3 mastery goals. They give no power. Track your progress after a match or on the wizard’s story page.
+- **Ultimates:** Titan’s Grip and Sky Fist have new looks.
+- **Sound:** Spells, hits, and menus have the sounds of the first versions again, and the wolf is a real one.
+- **Balance:** Q cooldowns: Fire 3.1 s (was 3), Ice 3.3 s (was 3.4), Lightning 3.5 s (was 3.6). Wind is unchanged.
+
+<details>
+<summary><b>Beta 2.2</b></summary>
 
 ### Türkçe
 
@@ -21,6 +70,8 @@
 - **Walls:** Any enemy wall stops Storm Bull, and the wall falls.
 - **Cards:** Each dash card shows how far it knocks opponents back.
 - **Sound:** Better sounds for fire and ice spells. One of the recordings used, edited: “ice.wav”, Sempoo, [freesound.org](https://freesound.org/people/Sempoo/sounds/380761), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+</details>
 
 <details>
 <summary><b>Beta 2.1</b></summary>
