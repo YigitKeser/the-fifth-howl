@@ -2,7 +2,30 @@
 
 [Oyunu indir / Download](README.md)
 
-## Beta 2.4
+## Beta 3.0
+
+### Türkçe
+
+- **Yeni büyücü gövdeleri:** On iki büyücünün hepsi uzadı, gerçek bir cübbe giydi.
+- **Yeni hareketler:** Yürüyüş, koşu, büyü atma, darbe alma ve elenme baştan yapıldı.
+- **Filmli kartlar:** Büyü, güçlendirme ve ulti kartları büyünün kendisini kısa bir filmle gösterir. Büyü Kitabı’nda da görebilirsin.
+- **Büyücü kartları:** Her büyücünün yeni bir resmi var.
+- **Ultiler:** Maç kamerasından daha büyük ve daha belirgin görünür.
+- **Kurt Gecesi:** Oylama seçeneklerinin resimleri yenilendi.
+- **Kurt Taşı:** Arenanın renkleri, ışığı ve lavı yenilendi.
+
+### English
+
+- **New wizard bodies:** All twelve wizards are taller and wear real robes.
+- **New animations:** Walking, running, casting, taking a hit, and falling are all new.
+- **Cards with films:** Spell, upgrade, and ultimate cards show the spell itself in a short film. The Spellbook has them, too.
+- **Wizard cards:** Every wizard has a new painting.
+- **Ultimates:** They are bigger and clearer from the match camera.
+- **Wolf Night:** The vote has new pictures.
+- **Wolfstone:** The arena has new colors, light, and lava.
+
+<details>
+<summary><b>Beta 2.4</b></summary>
 
 ### Türkçe
 
@@ -27,6 +50,8 @@
   - Wind: Q throws farther.
 - **Effect signs:** See how long a slow, burn, or stun lasts beside your skill bar.
 - **Quick cast:** Now a single on/off setting on the pause screen and in the options.
+
+</details>
 
 <details>
 <summary><b>Beta 2.3</b></summary>
