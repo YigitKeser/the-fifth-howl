@@ -2,7 +2,34 @@
 
 [Oyunu indir / Download](README.md)
 
-## Beta 2.3
+## Beta 2.4
+
+### Türkçe
+
+- **Spiker:** Seriler, düello, son raunt ve zafer artık sesle duyuruluyor. Seçeneklerden kapatabilirsin.
+- **Daha geniş arena:** Büyücüler birbirinden daha uzakta başlar, raundun ilk büyülerinden kaçabilirsin. Zemin daha erken kırılır, ama ortada kalan yer daha geniştir.
+- **Elementler:**
+  - Ateş: Q’nun vurduğu rakip kısa süre yanar.
+  - Buz: yavaşlatması güçlendi. Buz atılması yanından geçtiği rakibi, buz duvarı da ona dokunan rakibi yavaşlatır.
+  - Yıldırım: iki ayrı tuşla 1,5 saniye içinde vurursan rakip 0,4 saniye sersemler.
+  - Rüzgâr: Q daha uzağa savurur.
+- **Etki işaretleri:** Yavaşlama, yanma ve sersemlemenin kalan süresini beceri çubuğunun yanında görürsün.
+- **Hızlı kullanım (autocast):** Duraklatma ekranında ve Seçenekler’de tek bir açık/kapalı ayarı oldu.
+
+### English
+
+- **Announcer:** A voice calls out streaks, duels, the final round, and victory. You can turn it off in the options.
+- **A larger arena:** Wizards start farther apart, so you can dodge the first bolts of a round. The ground breaks earlier, but the center that stays is larger.
+- **Elements:**
+  - Fire: Q sets the opponent it hits on fire for a moment.
+  - Ice: slows more. An ice dash slows opponents it passes, and an ice wall slows opponents who touch it.
+  - Lightning: hit with two different keys within 1.5 seconds to stun for 0.4 seconds.
+  - Wind: Q throws farther.
+- **Effect signs:** See how long a slow, burn, or stun lasts beside your skill bar.
+- **Quick cast:** Now a single on/off setting on the pause screen and in the options.
+
+<details>
+<summary><b>Beta 2.3</b></summary>
 
 ### Türkçe
 
@@ -49,6 +76,8 @@
 - **Ultimates:** Titan’s Grip and Sky Fist have new looks.
 - **Sound:** Spells, hits, and menus have the sounds of the first versions again, and the wolf is a real one.
 - **Balance:** Q cooldowns: Fire 3.1 s (was 3), Ice 3.3 s (was 3.4), Lightning 3.5 s (was 3.6). Wind is unchanged.
+
+</details>
 
 <details>
 <summary><b>Beta 2.2</b></summary>
