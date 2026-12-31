@@ -2,7 +2,30 @@
 
 [Oyunu indir / Download](README.md)
 
-## Beta 3.0
+## Beta 3.0.1
+
+### Türkçe
+
+- **Yanlış darbe işareti:** Çevrim içi maçta canın eksilmediği halde vurulmuş gibi göründüğün anlar düzeldi.
+- **Lav:** Arenayı çevreleyen lav, harita büyümeden önceki genişliğine döndü.
+- **Takımlı oyun:** Takım arkadaşlarının can barı seninkiyle aynı renkte.
+- **Yıldırım:** Rakibi sersemletecek tuşun üstünde artık “SERSEMLET” yazar.
+- **Açıklamalar:** Büyücü ve büyü açıklamaları netleşti. Ayrıntıları tuşun üstüne gelince ve Büyü Kitabı’nda görürsün.
+- **İndirme:** Oyunun boyutu küçüldü.
+- **Güncelleme:** Çevrim içi oynamak için bu sürüm gerekir.
+
+### English
+
+- **False hit signs:** Online, the screen no longer shows that you were hit when you lost no health.
+- **Lava:** The lava around the arena is as wide as it was before the arena grew.
+- **Team matches:** Teammates have the same health bar color as you.
+- **Lightning:** The key that will stun an opponent now says “STUN”.
+- **Descriptions:** Wizard and spell descriptions are clearer. Hover over a key or open the Spellbook for details.
+- **Download:** The game is smaller.
+- **Update:** You need this version to play online.
+
+<details>
+<summary><b>Beta 3.0</b></summary>
 
 ### Türkçe
 
@@ -23,6 +46,8 @@
 - **Ultimates:** They are bigger and clearer from the match camera.
 - **Wolf Night:** The vote has new pictures.
 - **Wolfstone:** The arena has new colors, light, and lava.
+
+</details>
 
 <details>
 <summary><b>Beta 2.4</b></summary>
@@ -70,7 +95,7 @@
   - Thistle: rakibin içinden geçince ona az hasar verir ve hızlanır. Rakip yavaşlar ve kısa süre atılamaz.
   - Flint: atılınca ardında bir kaya kalır. Kayaya büyüyle vurursa kaya fırlar.
   - Hazel: Q basılıyken güç biriktirir, bırakınca atar. Biriktirirken yavaş yürür.
-  - Sable: yanından atıldığı rakibin W’sini bir kullanımlık çalar. İlk rauntta onun yerine Q’sunu çalar.
+  - Sable: yanından atıldığı rakibin W’sini bir kullanımlık çalar.
   - Teasel: hareketsiz kalınca dikenleri çıkar. Darbeler onu çok az savurur, ona dokunan geri savrulur.
 - **Düşme nedeni:** Düşünce seni kimin düşürdüğünü ve canının nereye gittiğini görürsün. Savrulduğun yol arenada noktalarla belirir.
 - **Raunt puanı:** Raunt sonunda kazandığın puan ve son raunda kaç canla başlayacağın yazar.
@@ -93,7 +118,7 @@
   - Thistle: passing through an opponent deals a little damage and speeds Thistle up. The opponent slows down and briefly cannot dash.
   - Flint: a dash leaves a boulder behind. Hit it with a spell to send it flying.
   - Hazel: holding Q charges it up, letting go fires it. Hazel walks slower while charging.
-  - Sable: dashing past an opponent steals their W for one use. In round 1 it steals their Q instead.
+  - Sable: dashing past an opponent steals their W for one use.
   - Teasel: standing still raises spikes. Hits barely move Teasel, and anyone who touches the spikes is thrown back.
 - **Why you fell:** When you fall, see who took you down and where your health went. Dots in the arena show the way you flew.
 - **Round points:** At round end, see the points you earned and the health you will start the final round with.
