@@ -26,4 +26,4 @@ You don’t need to come back for new versions. The game asks at launch and upda
 
 ---
 
-[Değişiklikler / What’s new](CHANGELOG.md) · [Gizlilik / Privacy](PRIVACY.md)
+[Oyun hakkında / About the game](CHANGELOG.md) · [Gizlilik / Privacy](PRIVACY.md)
